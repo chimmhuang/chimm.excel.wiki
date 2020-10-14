@@ -16,6 +16,10 @@
 - 支持变量公式。
 
 适用场景：
-由于`Chimm.Excel`是基于 excel 模板驱动的，所以相比较与其他程序，该程序最大的特点在于处理不同样式的表格。
-具体可以参照仓库目录下的 `README.md`文件
+由于`Chimm.Excel`是基于 excel 模板驱动的，所以相比较与其他程序，该程序最大的特点在于处理不同样式的表格。如图所示：
+**模板文件：**
+![模板文件](https://github.com/chimmhuang/chimm.excel/blob/master/images/template.png)
+**处理后的文件**
+![处理后的文件](https://github.com/chimmhuang/chimm.excel/blob/master/images/report.png)
+
 
