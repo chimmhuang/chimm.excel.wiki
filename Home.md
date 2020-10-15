@@ -32,3 +32,8 @@
 - `Row` ： 该类对应 `Excel` 的行对象
 - `Cell` ： 该类对应 `Excel` 的每一个单元格对象
 
+除此之外，还有一些类存储了表格的样式信息
+- `CellStyle`：该类存储了部分 Apache poi 的单元格样式信息。
+- `Font` ：该类存储了部分 Apache poi 的字体样式信息。
+- `MergedRegion`：该类存储的是整个sheet页表格的单元格合并信息
+
