@@ -16,10 +16,19 @@
 - 支持变量公式。
 
 适用场景：
-由于`Chimm.Excel`是基于 excel 模板驱动的，所以相比较与其他程序，该程序最大的特点在于处理不同样式的表格。如图所示：
+由于`Chimm.Excel`是基于 excel 模板驱动的，所以相比较与其他程序，该程序最大的特点在于处理不同样式的表格。
+
+# 功能展示
 **模板文件：**
 ![模板文件](https://github.com/chimmhuang/chimm.excel/blob/master/images/template.png)
 **处理后的文件**
 ![处理后的文件](https://github.com/chimmhuang/chimm.excel/blob/master/images/report.png)
 
+# 文档介绍
+我将详细的介绍核心操作类的详细功能，以下是核心操作类的大致说明
+- `ExcelHelper` ：整个程序的入口，主要功能有：获取模板、封装模板数据、导出二进制
+- `ExcelWorkbook` ： 该类对应的是整个 `Excel` 工作簿，对应 `Excel` 文件
+- `SheetTable` ：该类对应的是 `Excel` 的每一个 `sheet` 的表格对象
+- `Row` ： 该类对应 `Excel` 的行对象
+- `Cell` ： 该类对应 `Excel` 的每一个单元格对象
 
